@@ -1,0 +1,28 @@
+FINANCEIRO DA CASA — casca de aplicativo (versão 03/12/2026 casca-v1)
+
+O QUE É
+Uma página com nome, ícone e tela cheia que abre o aplicativo do Apps Script por dentro.
+A planilha e o app continuam iguais. Esta pasta só muda a "embalagem".
+
+1) COLOCAR O LINK
+Abra o arquivo index.html e procure a linha:
+    var LINK_DO_APP = 'COLE_AQUI_O_LINK';
+Troque COLE_AQUI_O_LINK pelo link do App da Web (começa com https://script.google.com/ e termina em /exec).
+(Se esquecer, o app pede o link na primeira vez que abrir e salva no celular.)
+
+2) PUBLICAR DE GRAÇA NO GITHUB PAGES
+a. Crie uma conta em github.com (se ainda não tiver).
+b. Clique em + (canto de cima) > New repository. Nome: financeiro-casa. Marque Public. Create repository.
+c. Na página do repositório: "uploading an existing file". Arraste TODOS os arquivos desta pasta
+   (index.html, manifest.webmanifest, sw.js e as imagens .png). Clique em Commit changes.
+d. Settings > Pages > Source: Deploy from a branch > Branch: main / (root) > Save.
+e. Em 1 a 2 minutos o endereço aparece no topo dessa página:
+   https://SEU-USUARIO.github.io/financeiro-casa/
+
+3) INSTALAR NO CELULAR
+Android (Chrome): abra o endereço do passo 2 > três pontinhos > Instalar app (ou Adicionar à tela inicial).
+iPhone (Safari): abra o endereço > botão Compartilhar > Adicionar à Tela de Início.
+
+ATUALIZAÇÕES
+Mudanças no app (Codigo.gs / Index.html do Apps Script) aparecem sozinhas, sem mexer aqui,
+desde que a publicação no Apps Script use "Gerenciar implantações > Nova versão" (o link /exec não muda).
