@@ -1,5 +1,6 @@
 FINANCEIRO DA CASA — casca de aplicativo (versão 03/12/2026 casca-v1)
 
+
 O QUE É
 Uma página com nome, ícone e tela cheia que abre o aplicativo do Apps Script por dentro.
 A planilha e o app continuam iguais. Esta pasta só muda a "embalagem".
