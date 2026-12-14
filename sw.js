@@ -1,6 +1,6 @@
 // Guarda a "casca" do aplicativo no celular para abrir rápido.
 // Os dados continuam vindo da planilha, pela internet.
-var VERSAO = 'casca-v1';
+var VERSAO = 'casca-v2';
 var ARQUIVOS = ['./', 'index.html', 'manifest.webmanifest', 'icone-192.png', 'icone-512.png',
   'icone-maskable-512.png', 'apple-touch-icon.png', 'favicon.png'];
 
